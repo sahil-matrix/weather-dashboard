@@ -1,0 +1,24 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  text-align: center;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+#weather {
+  margin-top: 20px;
+  font-size: 18px;
+}

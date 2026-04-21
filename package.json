@@ -1,0 +1,12 @@
+{
+  "name": "weather-dashboard",
+  "version": "1.0.0",
+  "description": "A simple weather dashboard using OpenWeatherMap API",
+  "main": "app.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": ["weather", "dashboard", "openweathermap"],
+  "author": "",
+  "license": "MIT"
+}
